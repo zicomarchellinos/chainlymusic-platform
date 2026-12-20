@@ -16,6 +16,14 @@ Demo live: **https://zmsg.my.id/chainlymusic/**
 - **Pencarian YouTube penuh (opsional)**: pasang kunci YouTube Data API v3 milikmu di
   Pengaturan (tersimpan hanya di browser) untuk mencari di seluruh YouTube.
 - **Playlist**: buat, ganti nama, hapus, tambah/hapus lagu; tersimpan per akun ChainlySSO.
+- **Impor playlist YouTube**: tempel tautan/ID playlist publik (memakai kunci Data
+  API milikmu, perkiraan kuota ditampilkan, maks 500 lagu, video privat/terhapus
+  dan duplikat dilewati, pilih lagu, simpan sebagai playlist baru atau gabung).
+  Impor dari akun sendiri (termasuk playlist privat dan Video yang disukai) lewat
+  login Google OAuth `youtube.readonly` dengan OAuth Client ID milikmu (origin
+  `https://zmsg.my.id`, tanpa client secret; token hanya di memori browser).
+  Playlist Tonton Nanti tidak bisa diakses API YouTube. Playlist juga bisa
+  diekspor: salin tautan YouTube, unduh `.txt`, atau `.m3u`.
 - **Favorit, terakhir diputar, antrean, timer tidur, lirik tempel sendiri**,
   pintasan keyboard (Spasi, ←/→, N, P), dan Media Session API untuk kontrol layar kunci.
 - **Mode Audio**: video YouTube mengecil jadi kartu kecil yang tetap terlihat dengan
