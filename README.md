@@ -31,6 +31,14 @@ Demo live: **https://zmsg.my.id/chainlymusic/**
   YouTube tidak tersedia lewat API resmi (Google menutup aksesnya), jadi
   disediakan impor file ekspor Google Takeout (`watch-history.json`/`.html`)
   yang dibaca lokal di browser menjadi playlist "Riwayat YouTube (Takeout)".
+- **Podcast & Radio**: 12 podcast Indonesia pilihan (Close The Door, Endgame,
+  Lentera Malam, GJLS, dan lain-lain) per kategori Komedi/Bisnis/Horor/Berita/
+  Teknologi, episode terverifikasi dari YouTube, muat episode terbaru memakai
+  kunci Data API, posisi episode tersimpan (resume), kecepatan 0,75–2×, cari
+  podcast di YouTube. Radio online Indonesia & dunia (Prambors, Delta, Hard
+  Rock FM, Smooth Jazz Lounge, Classic FM, dan lain-lain) diputar native
+  sehingga bisa background/layar kunci, favorit stasiun, cari stasiun lewat
+  direktori radio-browser.info (hanya stream HTTPS).
 - **Favorit, terakhir diputar, antrean, timer tidur, lirik tempel sendiri**,
   pintasan keyboard (Spasi, ←/→, N, P), dan Media Session API untuk kontrol layar kunci.
 - **Mode Audio**: video YouTube mengecil jadi kartu kecil yang tetap terlihat dengan
