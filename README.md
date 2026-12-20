@@ -28,6 +28,14 @@ Demo live: **https://zmsg.my.id/chainlymusic/**
   rekam suara lalu konversi, unduh hasil, dan pustaka musik lokal di IndexedDB
   yang bisa diputar di latar belakang lewat Media Session. Konversi/unduhan
   lagu dari YouTube tidak disediakan karena melanggar ketentuan YouTube.
+- **Statistik**: total waktu dengar, lagu diputar, lagu/artis/genre teratas,
+  grafik 7 hari, favorit, playlist, pencarian; tersimpan per akun, bisa direset.
+- **User online**: panel siapa yang sedang membuka ChainlyMusic dan lagu yang
+  diputar (presence MQTT broker publik, hanya nama/foto/judul lagu; bisa dimatikan).
+- **Monitor limit API**: perkiraan unit YouTube Data API terpakai hari ini
+  (pencarian 100, muat lebih banyak 100, uji kunci 1), batas harian bisa diatur,
+  peringatan 80%/95%, riwayat panggilan; angka resmi di Google Cloud Console,
+  reset tengah malam Pacific.
 - **Login ChainlySSO**: nama dan foto profil tersinkron; tamu tetap bisa mendengarkan.
 - Responsif HP dan desktop, mode bahasa Indonesia/Inggris, animasi menghormati
   `prefers-reduced-motion`.
