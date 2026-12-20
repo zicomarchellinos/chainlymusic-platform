@@ -18,6 +18,16 @@ Demo live: **https://zmsg.my.id/chainlymusic/**
 - **Playlist**: buat, ganti nama, hapus, tambah/hapus lagu; tersimpan per akun ChainlySSO.
 - **Favorit, terakhir diputar, antrean, timer tidur, lirik tempel sendiri**,
   pintasan keyboard (Spasi, ←/→, N, P), dan Media Session API untuk kontrol layar kunci.
+- **Mode Audio**: video YouTube mengecil jadi kartu kecil yang tetap terlihat dengan
+  sampul dan visualizer; musik lanjut saat pindah tab di dalam ChainlyMusic.
+  Tombol PiP (kontrol) dan Wake Lock (layar tetap menyala) tersedia bila browser
+  mendukung. Putar latar saat tab ditutup diminimalkan bergantung kebijakan
+  YouTube/browser dan dapat dijeda; pemutar tidak disembunyikan untuk mengakali aturan.
+- **Studio MP3**: konversi file audio milikmu sendiri (WAV/OGG/M4A/WebM/MP3,
+  maks 50 MB/15 menit) ke MP3 128/192/320 kbps lokal di browser (lamejs),
+  rekam suara lalu konversi, unduh hasil, dan pustaka musik lokal di IndexedDB
+  yang bisa diputar di latar belakang lewat Media Session. Konversi/unduhan
+  lagu dari YouTube tidak disediakan karena melanggar ketentuan YouTube.
 - **Login ChainlySSO**: nama dan foto profil tersinkron; tamu tetap bisa mendengarkan.
 - Responsif HP dan desktop, mode bahasa Indonesia/Inggris, animasi menghormati
   `prefers-reduced-motion`.
@@ -47,8 +57,9 @@ tersimpan di `localStorage` browser yang sama.
 
 ## Batasan demo
 
-Iklan dapat tampil sesuai kebijakan YouTube. Tidak ada unduhan offline, tidak ada
-proxy audio, dan hak cipta lagu milik artis/label masing-masing.
+Iklan dapat tampil sesuai kebijakan YouTube. Tidak ada unduhan offline dari
+YouTube, tidak ada proxy audio, dan hak cipta lagu milik artis/label masing-masing.
+Konversi MP3 hanya untuk file milik pengguna sendiri dan berjalan lokal.
 
 ## Lisensi
 
