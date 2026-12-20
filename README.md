@@ -24,6 +24,13 @@ Demo live: **https://zmsg.my.id/chainlymusic/**
   `https://zmsg.my.id`, tanpa client secret; token hanya di memori browser).
   Playlist Tonton Nanti tidak bisa diakses API YouTube. Playlist juga bisa
   diekspor: salin tautan YouTube, unduh `.txt`, atau `.m3u`.
+- **Langganan & riwayat**: dari akun OAuth yang sama, impor video terbaru
+  (25/50/100) dari channel langgananmu jadi playlist "Terbaru dari [channel]".
+  Riwayat dengar ChainlyMusic tampil di Koleksiku lengkap dengan waktu putar,
+  bisa diputar ulang, ditambah ke playlist, atau dihapus. Riwayat tontonan
+  YouTube tidak tersedia lewat API resmi (Google menutup aksesnya), jadi
+  disediakan impor file ekspor Google Takeout (`watch-history.json`/`.html`)
+  yang dibaca lokal di browser menjadi playlist "Riwayat YouTube (Takeout)".
 - **Favorit, terakhir diputar, antrean, timer tidur, lirik tempel sendiri**,
   pintasan keyboard (Spasi, ←/→, N, P), dan Media Session API untuk kontrol layar kunci.
 - **Mode Audio**: video YouTube mengecil jadi kartu kecil yang tetap terlihat dengan
