@@ -36,6 +36,18 @@ Demo live: **https://zmsg.my.id/chainlymusic/**
   (pencarian 100, muat lebih banyak 100, uji kunci 1), batas harian bisa diatur,
   peringatan 80%/95%, riwayat panggilan; angka resmi di Google Cloud Console,
   reset tengah malam Pacific.
+- **Lirik karaoke + AI**: lirik diambil otomatis dari LRCLIB (gratis, tanpa kunci),
+  versi sinkron ditandai per baris mengikuti lagu (ketuk baris untuk lompat,
+  geser sinkron ±0,5 detik, ukuran huruf, layar penuh). Panel **Makna lagu (AI)**
+  merangkum tema/mood secara otomatis di perangkat dan dilabeli jelas sebagai
+  ringkasan AI. Kalau lirik asli tidak ditemukan, tampil **lirik suasana buatan AI**
+  yang dilabeli "bukan lirik asli". Lirik tempel sendiri, salin, dan cari manual
+  (judul/artis) tetap tersedia.
+- **PWA + lanjutkan lagu**: bisa dipasang sebagai aplikasi (manifest + service
+  worker), tombol Pasang aplikasi di Pengaturan. Posisi lagu terakhir disimpan;
+  buka lagi dan ketuk "Lanjutkan lagu terakhir". Musik lokal MP3 tetap jalan saat
+  aplikasi diminimalkan/layar mati; lagu YouTube memakai PiP. Browser yang
+  ditutup total menghentikan semua pemutar web, termasuk ChainlyMusic.
 - **Login ChainlySSO**: nama dan foto profil tersinkron; tamu tetap bisa mendengarkan.
 - Responsif HP dan desktop, mode bahasa Indonesia/Inggris, animasi menghormati
   `prefers-reduced-motion`.
