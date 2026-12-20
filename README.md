@@ -1,0 +1,55 @@
+# ChainlyMusic
+
+Pemutar musik ekosistem **Chainly** dengan streaming resmi dari **YouTube**.
+Demo live: **https://zmsg.my.id/chainlymusic/**
+
+## Fitur
+
+- **Streaming resmi YouTube** lewat YouTube IFrame Player API (`youtube.com/iframe_api`):
+  putar/jeda, seek, volume, berikutnya/sebelumnya, acak, ulang (antrean/satu lagu).
+  Pemutar video selalu terlihat sesuai ketentuan YouTube.
+- **Katalog terkurasi** lintas genre (pop Indonesia, lo-fi, jazz, dangdut, K-pop, EDM,
+  akustik, religi). Setiap video diverifikasi lewat YouTube oEmbed; judul, artis, dan
+  sampul berasal dari respons oEmbed resmi.
+- **Tambah lagu apa pun**: tempel tautan YouTube (watch, youtu.be, Shorts), metadata
+  diambil lewat oEmbed tanpa kunci API.
+- **Pencarian YouTube penuh (opsional)**: pasang kunci YouTube Data API v3 milikmu di
+  Pengaturan (tersimpan hanya di browser) untuk mencari di seluruh YouTube.
+- **Playlist**: buat, ganti nama, hapus, tambah/hapus lagu; tersimpan per akun ChainlySSO.
+- **Favorit, terakhir diputar, antrean, timer tidur, lirik tempel sendiri**,
+  pintasan keyboard (Spasi, ←/→, N, P), dan Media Session API untuk kontrol layar kunci.
+- **Login ChainlySSO**: nama dan foto profil tersinkron; tamu tetap bisa mendengarkan.
+- Responsif HP dan desktop, mode bahasa Indonesia/Inggris, animasi menghormati
+  `prefers-reduced-motion`.
+
+## Cara kerja API YouTube
+
+| Kebutuhan | API | Kunci |
+| --- | --- | --- |
+| Pemutaran | YouTube IFrame Player API | Tidak perlu |
+| Metadata video tempelan | YouTube oEmbed | Tidak perlu |
+| Pencarian seluruh YouTube | YouTube Data API v3 `search.list` | Kunci milik pengguna |
+
+Kunci Data API gratis: buka
+[Google Cloud Console](https://console.cloud.google.com/apis/credentials), buat project,
+aktifkan **YouTube Data API v3**, buat **API key**, lalu tempel di Pengaturan ChainlyMusic.
+
+## Menjalankan lokal
+
+```bash
+npm test     # tes backend playlist
+npm start    # http://localhost:4173
+```
+
+Backend Node tanpa dependensi (`server.js`) menyajikan demo dan mencerminkan API
+playlist/favorit. Demo publik di zmsg.my.id adalah versi statisnya; data playlist
+tersimpan di `localStorage` browser yang sama.
+
+## Batasan demo
+
+Iklan dapat tampil sesuai kebijakan YouTube. Tidak ada unduhan offline, tidak ada
+proxy audio, dan hak cipta lagu milik artis/label masing-masing.
+
+## Lisensi
+
+MIT © Zico Marchellino Sinaga
