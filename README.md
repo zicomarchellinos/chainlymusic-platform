@@ -41,6 +41,11 @@ Demo live: **https://zmsg.my.id/chainlymusic/**
   direktori radio-browser.info (hanya stream HTTPS).
 - **Favorit, terakhir diputar, antrean, timer tidur, lirik tempel sendiri**,
   pintasan keyboard (Spasi, ←/→, N, P), dan Media Session API untuk kontrol layar kunci.
+- **Dashboard grafik**: menu Dashboard khusus grafik — KPI (waktu dengar, lagu,
+  favorit, playlist, kuota API), grafik garis besar waktu dengar/lagu diputar
+  per hari (7/30 hari, area gradien biru, titik data, tooltip sentuh/hover),
+  donut genre, heatmap jam & hari, bar artis/lagu teratas, gauge limit API +
+  grafik garis kuota per hari, panel user online.
 - **Mode Audio**: video YouTube mengecil jadi kartu kecil yang tetap terlihat dengan
   sampul dan visualizer; musik lanjut saat pindah tab di dalam ChainlyMusic.
   Tombol PiP (kontrol) dan Wake Lock (layar tetap menyala) tersedia bila browser
